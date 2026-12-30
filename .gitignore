@@ -1,0 +1,25 @@
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large dataset
+data/*.parquet
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+
+# IDE files
+.vscode/
+# Spark generated metadata
+output/**/.crc
+output/**/_SUCCESS
+output/**/._SUCCESS.crc
+output/**/.*.crc
+
+# Unrelated GitHub agent files
+.github/modernize/
